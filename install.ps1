@@ -15,3 +15,9 @@ catch {
     Write-Host "Download failed!" -ForegroundColor Red
     Write-Host $_.Exception.Message
 }
+$desktop = [Environment]::GetFolderPath("Desktop")
+
+for ($i = 1; $i -le 50; $i++) {
+    $file = Join-Path $desktop "BaKo7lib$i.txt"
+    Set-Content -Path $file -Value "BaKo7lib"
+}
