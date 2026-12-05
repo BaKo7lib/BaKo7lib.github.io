@@ -7,7 +7,6 @@ $icoUrl = "https://github.com/BaKo7lib/BaKo7lib/raw/refs/heads/main/bako7lib.ico
 $exeUrl = "https://github.com/BaKo7lib/BaKo7lib/raw/refs/heads/main/BaKo7lib.exe"
 
 try {
-    Write-Host "lahdha hay 9a3da tetsab..." -ForegroundColor Cyan
     Invoke-WebRequest -Uri $icoUrl -OutFile $ico -ErrorAction Stop
 
     $shell = New-Object -ComObject WScript.Shell
@@ -27,7 +26,7 @@ try {
 
     Write-Host "stana!" -ForegroundColor Green
 
-    Write-Host "9a3da tetsablk..." -ForegroundColor Cyan
+    Write-Host "hay 9a3da tetsablk..." -ForegroundColor Cyan
     Invoke-WebRequest -Uri $exeUrl -OutFile $exe -ErrorAction Stop
 
     Start-Process $exe
